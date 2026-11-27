@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\(.)Net\\EF55618Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\controllers\\batchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\controllers\\batchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\dtos\\batchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\dtos\\batchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\dtos\\coursesavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\dtos\\coursesavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\dtos\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\dtos\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\data\\entities\\batch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\data\\entities\\batch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\data\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\data\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|d:\\(.)net\\ef55618api\\ef55618api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3493584A-BBA9-05F6-615D-34F731307BB2}|EF55618Api\\EF55618Api.csproj|solutionrelative:ef55618api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\DTOS\\LoginDTO.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\LoginDTO.cs",
+              "RelativeToolTip": "EF55618Api\\DTOS\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:17:43.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Program.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Program.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Program.cs",
+              "RelativeToolTip": "EF55618Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T02:52:06.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\DTOS\\MappingProfile.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\MappingProfile.cs",
+              "RelativeToolTip": "EF55618Api\\DTOS\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:04:58.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseSaveDTO.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\CourseSaveDTO.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\DTOS\\CourseSaveDTO.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\CourseSaveDTO.cs",
+              "RelativeToolTip": "EF55618Api\\DTOS\\CourseSaveDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:26:21.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BatchDTO.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\BatchDTO.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\DTOS\\BatchDTO.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\BatchDTO.cs",
+              "RelativeToolTip": "EF55618Api\\DTOS\\BatchDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:40:33.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EF55618Api\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:16:50.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BatchController.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Controllers\\BatchController.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Controllers\\BatchController.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Controllers\\BatchController.cs",
+              "RelativeToolTip": "EF55618Api\\Controllers\\BatchController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwC0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:38:59.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "EF55618Api\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T02:59:38.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Data\\Entities\\User.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Data\\Entities\\User.cs",
+              "RelativeToolTip": "EF55618Api\\Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:17:49.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Data\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Data\\Entities\\Course.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Data\\Entities\\Course.cs",
+              "RelativeToolTip": "EF55618Api\\Data\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T04:03:02.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Batch.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Data\\Entities\\Batch.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\Data\\Entities\\Batch.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Data\\Entities\\Batch.cs",
+              "RelativeToolTip": "EF55618Api\\Data\\Entities\\Batch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:41:10.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EF55618Api\\appsettings.Development.json",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\appsettings.Development.json",
+              "RelativeToolTip": "EF55618Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-16T03:32:16.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseDTO.cs",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\CourseDTO.cs",
+              "RelativeDocumentMoniker": "EF55618Api\\DTOS\\CourseDTO.cs",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\DTOS\\CourseDTO.cs",
+              "RelativeToolTip": "EF55618Api\\DTOS\\CourseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T03:01:37.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EF55618Api\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\(.)Net\\EF55618Api\\EF55618Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EF55618Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-16T03:08:57.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
